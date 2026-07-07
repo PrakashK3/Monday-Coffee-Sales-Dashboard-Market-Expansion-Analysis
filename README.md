@@ -35,8 +35,6 @@ Average rating of 3.99 out of 8 suggests room for product/service quality improv
 
 🏙️ City-wise Performance Analysis
 
-CityRevenueOrdersUnique CxGrowth PotentialPune₹12,58,2902,13552HighChennai₹9,44,1201,60145HighBangalore₹8,60,1101,46440MediumJaipur₹5,20,0001,10069HighDelhi₹4,80,0001,05068HighMumbai₹3,20,00085038Medium
-
 Pune leads with ₹12,58,290 — contributing 20.78% of total revenue.
 Chennai and Bangalore are strong second and third performers.
 Jaipur and Delhi show moderate revenue but stand out on customer acquisition metrics.
@@ -46,17 +44,26 @@ Jaipur leads with 69 unique customers — the highest in the dataset.
 
 Top Selling Products by Revenue:
 
-Cold Brew Coffee — ₹11,93,000 (highest revenue product)
+Cold Brew Coffee Pack (6 Bottles) — ₹11,93,000 (highest revenue product)
 Coffee Beans (500g) — ₹7,31,000
 Coffee Gift Set — ₹4,86,000
 Ground Espresso — ₹4,45,000
 Tote Bag with Coffee — ₹3,88,000
 
-A SQL window function (RANK() OVER (PARTITION BY city)) was used to identify the #1 selling product in each city. Cold Brew Coffee consistently appears as the top product across most cities.
+A SQL window function (RANK() OVER (PARTITION BY city)) was used to identify the #1 selling product in each city. Cold Brew Coffee Pack (6 Bottles) consistently appears as the top product across most cities.
 
 📈 Monthly Sales Trend
 
-MonthRevenueNoteJanuary₹5,68,000Moderate startFebruary₹6,27,000Steady growthMarch₹7,24,000Peak Q1 performanceApril₹3,15,000Significant dipMay–Aug—Recovery phaseSeptember₹5,59,000Mid-year stabilizationOctober₹6,87,000Pre-festive spikeNovember₹7,09,000Festive season peakDecember₹5,72,000Year-end close
+Month Revenue Note
+January ₹5,68,000 Moderate start
+February ₹6,27,000 Steady growth 
+March ₹7,24,000 Peak Q1 performance
+April ₹3,15,000 Significant dip
+May–Aug—Recovery phase 
+September ₹5,59,000 Mid-year stabilization
+October ₹6,87,000Pre-festive spike
+November₹7,09,000 Festive season peak
+December₹5,72,000 Year-end close
 
 Insight: March and November are the strongest sales months — ideal timing for marketing campaigns and new product launches.
 
@@ -72,8 +79,6 @@ Kolkata — 3.7M consumers
 Avg Sale per Customer: Ahmedabad (₹611) > Chennai (₹589) > Bangalore (₹587)
 
 🎯 Market Expansion Recommendation
-
-RankCityAvg Sale/CxAvg Rent/CxKey MetricReason🥇Pune₹24,197₹2942,135 ordersHighest sales, lowest rent-to-revenue ratio🥈Delhi₹11,035₹3307.75M consumersHighest coffee consumer base, low rent🥉Jaipur₹11,644₹15669 unique cxMost unique customers, lowest rent
 
 🥇 Pune — Best Overall Market
 
